@@ -1,4 +1,4 @@
-#profile-title: 🛡️ Lumunarev VPN Pro 🛡️
+#profile-title: 🛡️ Lumunarev VPN PRO 🛡️
 
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&security=none&type=tcp#📡 тгк @lumunarev
 
